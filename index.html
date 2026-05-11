@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Studio Ghibli | Mundo de Magia e Fantasia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="sky-background">
+        <div class="cloud cloud-1"></div>
+        <div class="cloud cloud-2"></div>
+        <div class="cloud cloud-3"></div>
+    </div>
+
+    <div class="container">
+        <!-- Header com navegação elegante -->
+        <header class="main-header">
+            <div class="logo-container">
+                <div class="logo-icon">🍃</div>
+                <h1 class="site-title">Studio Ghibli</h1>
+                <div class="logo-icon">🐱</div>
+            </div>
+            <div class="header-decoration">
+                <div class="deco-line"></div>
+                <div class="deco-dot"></div>
+                <div class="deco-line"></div>
+            </div>
+        </header>
+
+        <!-- Página Home -->
+        <main id="homePage" class="page active">
+            <section class="hero-section">
+                <div class="search-container">
+                    <div class="search-wrapper">
+                        <input type="text" id="searchInput" class="search-input"
+                            placeholder="Busque por um filme... Ex: Totoro, Chihiro, Castle..." autocomplete="off">
+                        <button id="searchBtn" class="search-btn">
+                            <span class="btn-text">Buscar</span>
+                            <span class="btn-icon">✨</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="ghibli-mascot">
+                    <div class="custom-image-animation">
+                        <img src="assets/images/person1-removebg-preview.png" alt="Personagem Ghibli" class="ghibli-character">
+                    </div>
+                    <p class="mascot-text">"A magia está em cada detalhe"</p>
+                </div>
+
+                <section id="resultsContainer" class="results-container">
+                    <div class="welcome-message fade-in">
+                        <div class="welcome-card">
+                            <div class="sparkle">✨</div>
+                            <h2>Bem-vindo ao mundo Ghibli</h2>
+                            <p>Explore o catálogo de filmes do lendário Studio Ghibli e descubra histórias que tocam o
+                                coração.</p>
+                            <div class="film-highlights">
+                                <span class="highlight">🎬 Meu Amigo Totoro</span>
+                                <span class="highlight">🏯 A Viagem de Chihiro</span>
+                                <span class="highlight">🏰 Castelo Animado</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+        </main>
+
+        <!-- Modal de Detalhes do Filme -->
+        <div id="movieModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 id="modalTitle">Castle in the Sky</h2>
+                    <button class="close-modal" id="closeModalBtn">
+                        <span>✕</span>
+                    </button>
+                </div>
+                <div class="modal-body" id="modalBody">
+                    <!-- Conteúdo dinâmico via JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-decoration">
+                <div class="wind-line"></div>
+                <div class="wind-line"></div>
+                <div class="wind-line"></div>
+            </div>
+            <p class="footer-text">Created by Pedro Sousa</p>
+            <p class="footer-text small">✨ Inspirado no universo mágico do Studio Ghibli ✨</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
